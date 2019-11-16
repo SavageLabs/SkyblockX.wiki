@@ -67,7 +67,7 @@ Be sure to turn the server off after, and delete the old world file to prevent c
 _You will need a permissions manager for this part, I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) as it is the optimal permissions manager at the time of writing._
 
 **Take Note:**
-* SkyblockX automatically lists the permission required if an action is denied.
+SkyblockX automatically lists the permission required if an action is denied.
 ![This action requires the permission skyblockx.obsidiantolava](https://i.imgur.com/W5jpC2M.png)
 
 **Authorize User**: 
