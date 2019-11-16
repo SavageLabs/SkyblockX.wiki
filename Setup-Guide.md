@@ -33,7 +33,11 @@ If you can't find the folder. Check and make sure it is in the intended director
 <details>
 <summary>Run the command <code>java -jar spigot.jar</code>, the server should generate some files and then turn off.</summary>
 <br/>
-Test
+<img src = "stepFive.png"/>
+
+In case of an error such as this
+<img src = "stepFiveError.png"/>
+check if your file name is correct
 </details> 
 <details>
 <summary>This should generate a file called <code>eula.txt</code>, open it, and change the value of eula to true.</summary>
