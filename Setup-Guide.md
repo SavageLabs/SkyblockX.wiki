@@ -43,4 +43,4 @@ _You will need a permissions manager for this part, I recommend [LuckPerms](http
 
 **Authorize User**: 
 * Run `/lp` and follow the setup guide it outputs if this is a fresh install. <br/>
-* The latest version of LuckPerms is 4.4.1 at the time of writing and it requires you to run `/lp user SavageFactions permission set luckperms.* true`
+* The latest version of LuckPerms is 4.4.1 at the time of writing and it requires you to run <br/> `/lp user SavageFactions permission set luckperms.* true`
