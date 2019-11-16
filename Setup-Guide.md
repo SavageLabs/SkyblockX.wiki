@@ -1,0 +1,26 @@
+## Setting up the Minecraft Server
+_Please have Java 8 installed on the server machine prior to starting this guide._
+1. Download PaperSpigot from [PaperMC](https://papermc.io/downloads#Paper-1.14), vanilla spigot will also work, however, we reccomend using PaperMC.
+2. Create a folder for your minecraft server, for this example we're gonna call it `minecraft-server`.
+3. Copy the minecraft jar file you downloaded in step 1, and rename the file to `spigot.jar`.
+4. Navigate to the `minecraft-server` folder in commandline.
+5. Run the command `java -jar spigot.jar`, the server should generate some files and then turn off.
+6. This should generate a file called `eula.txt`, open it, and change the value of eula to true. 
+7. Run the command `java -jar spigot.jar` again, and the server should start successfully.
+8. Download the latest SkyblockX jar file from the [releases](https://github.com/illyria-io/SkyblockX/releases) section.
+9. Put this file from step 8 inside of the `plugins` folder inside of the `minecraft-server` folder.
+10. Reload or restart the minecraft server.
+
+# Initial Setup
+
+_Before you configure this plugin, SkyblockX uses `json` for it's config files instead of the `yml` files plugins traditionally use. If you are not familiar with this filetype I urge you to use a JSON supported editor,  you can use this [online editor like jsoneditoronline](https://jsoneditoronline.org/) or a [local one like VSCode](https://code.visualstudio.com/)._
+
+
+### World Setup
+When SkyblockX loads it creates the world it needs automatically. <br/>
+This world is named `skyblockx` by default. <br/>
+You can go into the `config.json` file found inside `/plugins/SkyblockX/` and change the setting `skyblockWorldName` to your desired value. <br/>
+Be sure to turn the server off after, and delete the old world file to prevent cluttering your server with unused worlds. 
+
+### Permissions
+
