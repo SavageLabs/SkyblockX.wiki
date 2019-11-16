@@ -4,7 +4,7 @@ _Please have Java 8 installed on the server machine prior to starting this guide
 <summary>Download PaperSpigot from <a href ="https://papermc.io/downloads#Paper-1.14">PaperMC</a>, vanilla spigot will also work, however, we recommend 
 using PaperMC.</summary>
 <br/>
-Big bruh
+<img src="./Screenshot (170).png/>
 </details> 
 <details> 
 <summary>Create a folder for your minecraft server, for this example we're gonna call it <code>minecraft-server</code>.</summary>
