@@ -79,4 +79,4 @@ The latest version of LuckPerms is 4.4.1 at the time of writing and it requires 
 </details>
 
 **Adding Permissions to `default` group**: <br/>
-_The default command to set a permission for the default group in LuckPerms is `/lp group default permission <permission.node>`. With `<permission.node>` being the permission node._
+_The default command to set a permission for the default group in LuckPerms is `/lp group default permission <permission.node>`, with `<permission.node>` being the permission node._
