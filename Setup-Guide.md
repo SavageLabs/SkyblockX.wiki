@@ -20,7 +20,14 @@ using PaperMC.</summary>
 <details>
 <summary>Navigate to the <code>minecraft-server</code> folder in commandline.</summary>
 <br/>
-Test
+Step One
+Important: Mac/Linux users use terminal, while Windows users use Windows Powershell
+<img src = "stepFourPartOne.png"/>
+Step Two
+<img src = "stepFourPartTwo.png"/>
+In case if you can't find the folder. Check if it is in the intended directory.
+<img src = "stepFourPartThree.png"/>
+If you can't find the folder. Check and make sure it is in the intended directory.
 </details> 
 <details>
 <summary>Run the command <code>java -jar spigot.jar</code>, the server should generate some files and then turn off.</summary>
