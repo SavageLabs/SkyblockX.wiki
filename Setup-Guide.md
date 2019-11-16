@@ -73,6 +73,6 @@ _You will need a permissions manager for this part, I recommend [LuckPerms](http
 <details>
 <summary>Run <code>/lp</code> and follow the setup guide it outputs if this is a fresh install.</summary> 
 <br/>
-* The latest version of LuckPerms is 4.4.1 at the time of writing and it requires you to run <br/> <code>/lp user SavageFactions permission set luckperms.* true</code>
+* The latest version of LuckPerms is 4.4.1 at the time of writing and it requires you to run <br/> <code>/lp user SavageFactions permission set luckperms.* true</code>.<br/>
 <i>If you're using an alternate permissions manager follow it's respective setup guide.</i>
 </details>
