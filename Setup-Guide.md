@@ -81,5 +81,6 @@ The latest version of LuckPerms is 4.4.1 at the time of writing and it requires 
 **Adding Permissions to `default` group**: <br/>
 _The default command to set a permission for the default group in LuckPerms is `/lp group default permission <permission.node>`, with `<permission.node>` being the permission node._
 
-Due to the plugin listing missing permissions, from here you can simply de-op your self and try different actions like `/is create`.
+Due to the plugin listing missing permissions, from here you can simply de-op your self and try different actions like `/is create`.<br/>
+![`[!] This command requires the permission skyblockx.create`](https://i.imgur.com/gYQrOZX.png)
 The plugin will show the missing permission like the example above, and you can simply add them _(Permissions Kits Soon<sup>TM</sup>)_. 
