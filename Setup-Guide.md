@@ -1,6 +1,6 @@
 ## Setting up the Minecraft Server
 _Please have Java 8 installed on the server machine prior to starting this guide._
-1. Download PaperSpigot from [PaperMC](https://papermc.io/downloads#Paper-1.14), vanilla spigot will also work, however, we reccomend using PaperMC.
+1. Download PaperSpigot from [PaperMC](https://papermc.io/downloads#Paper-1.14), vanilla spigot will also work, however, we recommend using PaperMC.
 2. Create a folder for your minecraft server, for this example we're gonna call it `minecraft-server`.
 3. Copy the minecraft jar file you downloaded in step 1, and rename the file to `spigot.jar`.
 4. Navigate to the `minecraft-server` folder in commandline.
