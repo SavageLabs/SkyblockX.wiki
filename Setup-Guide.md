@@ -22,27 +22,27 @@ Note:paper-226 could be any number so it is paper-###
 <summary>Navigate to the <code>minecraft-server</code> folder in commandline.</summary>
 <br/>
 Step One
-Important: Mac/Linux users use terminal, while Windows users use Windows Powershell
+Important: Mac/Linux users use terminal, while Windows users use Windows Powershell:
 <img src = "stepFourPartOne.png"/>
 Step Two
 <img src = "stepFourPartTwo.png"/>
 In case if you can't find the folder. Check if it is in the intended directory.
 <img src = "stepFourPartThree.png"/>
-If you can't find the folder. Check and make sure it is in the intended directory.
+If you can't find the folder. Check and make sure it is in the intended directory!
 </details> 
 <details>
 <summary>Run the command <code>java -jar spigot.jar</code>, the server should generate some files and then turn off.</summary>
 <br/>
 <img src = "stepFive.png"/>
 
-In case of an error such as this
+In case of an error such as this:
 <img src = "stepFiveError.png"/>
-check if your file name is correct
+Check if your file name is correct!
 </details> 
 <details>
 <summary>This should generate a file called <code>eula.txt</code>, open it, and change the value of eula to true.</summary>
 <br/>
-Test
+<img src = "stepSix.png"/>
 </details>
 <details>  
 <summary>Run the command <code>java -jar spigot.jar</code> again, and the server should start successfully.</summary>
