@@ -47,7 +47,11 @@ Check if your file name is correct!
 <details>  
 <summary>Run the command <code>java -jar spigot.jar</code> again, and the server should start successfully.</summary>
 <br/>
-Test
+Note: This is the step that determines if you did step 1-6 correctly.
+If this step fails to work, I recommend rereading steps 1-6 and pay attention
+to the details you put.
+<img src = "stepSeven.png"/>
+Once you got this down, it should be easy to reach the end.
 </details> 
 <details>
 <summary>Download the latest SkyblockX jar file from the <a href ="https://github.com/illyria-io/SkyblockX/releases"<code>releases</code></a> section.</summary>
