@@ -14,6 +14,7 @@ using PaperMC.</summary>
 <details>
 <summary>Copy the minecraft jar file you downloaded in step 1, and rename the file to <code>spigot.jar</code>.</summary>
 <br/>
+Note:paper-226 could be any number so it is paper-###
 <img src = "./stepThreePartOne.png"/>
 <img src = "./stepThreePartTwo.png"/>
 </details> 
