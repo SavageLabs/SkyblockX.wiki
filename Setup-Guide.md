@@ -40,3 +40,5 @@ _You will need a permissions manager for this part, I recommend [LuckPerms](http
 **Take Note:**
 * SkyblockX automatically lists the permission required if an action is denied.
 ![This action requires the permission skyblockx.obsidiantolava](https://i.imgur.com/W5jpC2M.png)
+
+**Authorize User**: Run `/lp` and follow the setup guide it outputs if this is a fresh install.
