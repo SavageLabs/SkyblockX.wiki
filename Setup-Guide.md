@@ -23,4 +23,4 @@ You can go into the `config.json` file found inside `/plugins/SkyblockX/` and ch
 Be sure to turn the server off after, and delete the old world file to prevent cluttering your server with unused worlds. 
 
 ### Permissions
-
+_You will need a permissions manager for this part, I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) as it is the optimal permissions manager at the time of writing.
