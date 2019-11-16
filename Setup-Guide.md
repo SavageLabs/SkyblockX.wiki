@@ -9,7 +9,7 @@ using PaperMC.</summary>
 <details> 
 <summary>Create a folder for your minecraft server, for this example we're gonna call it <code>minecraft-server</code>.</summary>
 <br/>
-Test
+<img src = "./stepTwo.png"/>
 </details>
 <details>
 <summary>Copy the minecraft jar file you downloaded in step 1, and rename the file to <code>spigot.jar</code>.</summary>
