@@ -70,5 +70,9 @@ _You will need a permissions manager for this part, I recommend [LuckPerms](http
 ![This action requires the permission skyblockx.obsidiantolava](https://i.imgur.com/W5jpC2M.png)
 
 **Authorize User**: 
-* Run `/lp` and follow the setup guide it outputs if this is a fresh install. <br/>
+<details>
+<summary>Run `/lp` and follow the setup guide it outputs if this is a fresh install.</summary> 
+<br/>
 * The latest version of LuckPerms is 4.4.1 at the time of writing and it requires you to run <br/> `/lp user SavageFactions permission set luckperms.* true`
+_If you're using an alternate permissions manager follow it's respective setup guide._
+</details>
