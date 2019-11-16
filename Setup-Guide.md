@@ -77,3 +77,5 @@ _You will need a permissions manager for this part, I recommend [LuckPerms](http
 The latest version of LuckPerms is 4.4.1 at the time of writing and it requires you to run <br/> <code>/lp user SavageFactions permission set luckperms.* true</code>.<br/>
 <i>If you're using an alternate permissions manager follow its respective setup guide.</i>
 </details>
+
+**Adding Permissions to `default` group**:
