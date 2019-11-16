@@ -84,3 +84,5 @@ _The default command to set a permission for the default group in LuckPerms is `
 Due to the plugin listing missing permissions, from here you can simply de-op your self and try different actions like `/is create`.<br/>
 ![`[!] This command requires the permission skyblockx.create`](https://i.imgur.com/gYQrOZX.png) <br/>
 The plugin will show the missing permission like the example above, and you can simply add them _(Permissions Kits Soon<sup>TM</sup>)_. 
+
+The permission list can be found [https://comingsoon.com](here.) 
