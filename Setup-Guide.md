@@ -14,7 +14,8 @@ using PaperMC.</summary>
 <details>
 <summary>Copy the minecraft jar file you downloaded in step 1, and rename the file to <code>spigot.jar</code>.</summary>
 <br/>
-Test
+<img src = "./stepThreePartOne.png"/>
+<img src = "./stepThreePartTwo.png"/>
 </details> 
 <details>
 <summary>Navigate to the <code>minecraft-server</code> folder in commandline.</summary>
