@@ -1,7 +1,7 @@
 ## Setting up the Minecraft Server
 _Please have Java 8 installed on the server machine prior to starting this guide._
 <details>
-<summary>Download PaperSpigot from [PaperMC](https://papermc.io/downloads#Paper-1.14), vanilla spigot will also work, however, we recommend using PaperMC.</summary>
+<summary>Download PaperSpigot from <a href ="https://papermc.io/downloads#Paper-1.14">[PaperMC]</a>, vanilla spigot will also work, however, we recommend using PaperMC.</summary>
 <br/>
 Big bruh
 </details> 
