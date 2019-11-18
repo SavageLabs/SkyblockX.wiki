@@ -32,3 +32,13 @@ Lets take a look:
       }
     ]
 ```
+Each value we find inside the square brackets is considered a _weighted item_. <br/>
+Lets narrow down to one of these items.
+```json
+{
+ "value": "COBBLESTONE",
+ "weight": 5
+}
+```
+Each item's _value_ field is the material name for the block that it is supposed to form. <br/>
+The _weight_ field controls how likely the probability of it is to spawn. The value will be relative dependent on the other weighted items' weight as well. You can add as many weighted item's as you want to each level. Just dont forget the `,` between each item!
