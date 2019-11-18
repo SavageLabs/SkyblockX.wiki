@@ -1,0 +1,1 @@
+_This wiki allows contributions from the community, please keep it clean, and follow the style set by existing pages._
