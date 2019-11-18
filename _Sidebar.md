@@ -3,3 +3,4 @@
 	* [Initial SkyblockX Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#initial-setup)
 		* [World Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#world-setup)
 		* [Permissions Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#permissions)
+* [Ore Generator](https://github.com/illyria-io/SkyblockX/wiki/Ore-Generator)
