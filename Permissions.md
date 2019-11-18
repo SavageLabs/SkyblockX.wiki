@@ -12,6 +12,7 @@ TELEPORT | `skyblockx.teleport`
 LEAVE | `skyblockx.leave`
 MENU | `skyblockx.menu`
 HOME | `skyblockx.home`
+ALLOWVISITOR | `skyblockx.allowvisitor`
 QUEST | `skyblockx.quest`
 OBSIDIANTOLAVA | `skyblockx.obsidiantolava`
 SE_SAVESTUCT | `skyblockx.se.savestructure`
