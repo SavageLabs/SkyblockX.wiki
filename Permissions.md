@@ -9,6 +9,7 @@ COOP | `skyblockx.coop`
 MEMBER | `skyblockx.member`
 REMOVE | `skyblockx.remove`
 TELEPORT | `skyblockx.teleport`
+LEAVE | `skyblockx.leave`
 MENU | `skyblockx.menu`
 HOME | `skyblockx.home`
 QUEST | `skyblockx.quest`
