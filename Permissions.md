@@ -1,38 +1,38 @@
 Permission Name | Permission Node | Permission Description
 --- | --- | ---
-CREATE | `skyblockx.create` | create
- | `skyblockx.createanisland.` | create an island.
-GO | `skyblockx.go` | go
- | `skyblockx.gotoyourisland.` | go to your island.
-DELETE | `skyblockx.delete` | delete
- | `skyblockx.deleteyourisland.` | delete your island.
-BYPASS | `skyblockx.bypass` | bypass
- | `skyblockx.administratorbypasspermisssions.` | administrator bypass permisssions.
-BORDER | `skyblockx.border` | border
- | `skyblockx.updateyourislandborder.` | update your island border.
-COOP | `skyblockx.coop` | coop
- | `skyblockx.co-opaplayer.` | co-op a player.
-MEMBER | `skyblockx.member` | member
- | `skyblockx.manageislandmembers.` | manage island members.
-REMOVE | `skyblockx.remove` | remove
- | `skyblockx.remove/expelaplayerfromyourisland.` | remove/expel a player from your island.
-TELEPORT | `skyblockx.teleport` | teleport
- | `skyblockx.teleporttoanotherisland.` | teleport to another island.
-LEAVE | `skyblockx.leave` | leave
- | `skyblockx.leaveyourisland.` | leave your island.
-MENU | `skyblockx.menu` | menu
- | `skyblockx.opentheislandmenu.` | open the island menu.
-HOME | `skyblockx.home` | home
- | `skyblockx.manageislandhomes.` | manage island homes.
-ALLOWVISITOR | `skyblockx.allowvisitor` | allowvisitor
- | `skyblockx.allowvisitorsonyourisland.` | allow visitors on your island.
-QUEST | `skyblockx.quest` | quest
- | `skyblockx.openingthequestinggui.` | opening the questing gui.
-OBSIDIANTOLAVA | `skyblockx.obsidiantolava` | obsidiantolava
- | `skyblockx.turnobsidiantolavawithanemptybucket` | turn obsidian to lava with an empty bucket
-SE_SAVESTUCT | `skyblockx.se.savestructure` | se.savestructure
- | `skyblockx.administratorskyblockeditsave` | administrator skyblock edit save
-SE_PASTESTRUCT | `skyblockx.se.pastestructure` | se.pastestructure
- | `skyblockx.administratorskyblockeditpaste` | administrator skyblock edit paste
-SE_REGIONS | `skyblockx.se.regions` | se.regions
- | `skyblockx.setpositionsandmakearegion` | set positions and make a region
+
+    CREATE("create" | `skyblockx.create` |  create an island.
+
+    GO("go" | `skyblockx.go` |  go to your island.
+
+    DELETE("delete" | `skyblockx.delete` |  delete your island.
+
+    BYPASS("bypass" | `skyblockx.bypass` |  administrator bypass permisssions.
+
+    BORDER("border" | `skyblockx.border` |  update your island border.
+
+    COOP("coop" | `skyblockx.coop` |  co-op a player.
+
+    MEMBER("member" | `skyblockx.member` |  manage island members.
+
+    REMOVE("remove" | `skyblockx.remove` |  remove/expel a player from your island.
+
+    TELEPORT("teleport" | `skyblockx.teleport` |  teleport to another island.
+
+    LEAVE("leave" | `skyblockx.leave` |  leave your island.
+
+    MENU("menu" | `skyblockx.menu` |  open the island menu.
+
+    HOME("home" | `skyblockx.home` |  manage island homes.
+
+    ALLOWVISITOR("allowvisitor" | `skyblockx.allowvisitor` |  allow visitors on your island.
+
+    QUEST("quest" | `skyblockx.quest` |  opening the questing gui.
+
+    OBSIDIANTOLAVA("obsidiantolava" | `skyblockx.obsidiantolava` |  turn obsidian to lava with an empty bucket
+
+    SE_SAVESTUCT("se.savestructure" | `skyblockx.se.savestructure` |  administrator skyblock edit save
+
+    SE_PASTESTRUCT("se.pastestructure" | `skyblockx.se.pastestructure` |  administrator skyblock edit paste
+
+    SE_REGIONS("se.regions" | `skyblockx.se.regions` |  set positions and make a region)
