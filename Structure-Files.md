@@ -11,5 +11,20 @@ The file format is not fully complete yet, if you run into any issues with it, [
 SkyblockX comes with a default island, which is automatically exported to the `/plugins/SkyblockX/stuctures` folder if none is found on island creation.
 
 ### Custom Structure File
+To create an island structure file first you need to build an island. <br/>
+Notice the 2 stone blocks I added as anchor points for the minimum and max location.
+![](https://i.imgur.com/MSYy20p.png)
 
+Next, we will set these anchor points.
+Type `/is pos 1` and right click the first block.
+![](https://i.imgur.com/pq8ulGZ.png)
+Now do the same for `/is pos 2` but use the other anchor.
+Now you have selected a cuboid, delete the blocks for the anchor points by breaking them.
+Next go stand where you want the player to spawn.
+![](https://i.imgur.com/2aKJD7F.png)
+Then run `/is savestruct <name>`, so for example `/is savestruct island-2`
+
+Now you can test if it was saved correctly by using `/is pastestruct <name>`.
+
+This can now be used in the island create gui configuration.
 
