@@ -1,6 +1,7 @@
 Permission Name | Permission Node | Permission Description | Permission Default 
 --- | --- | --- | ---
 CREATE | `skyblockx.create` |  create an island. |  TRUE
+RELOAD | `skyblockx.reload` |  reload the plugin |  OP
 GO | `skyblockx.go` |  go to your island. |  TRUE
 DELETE | `skyblockx.delete` |  delete your island. |  TRUE
 BYPASS | `skyblockx.bypass` |  administrator bypass permisssions. |  OP
