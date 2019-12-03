@@ -18,4 +18,7 @@ QUEST | `skyblockx.quest` |  opening the questing gui. |  TRUE
 OBSIDIANTOLAVA | `skyblockx.obsidiantolava` |  turn obsidian to lava with an empty bucket |  FALSE
 SE_SAVESTUCT | `skyblockx.se.savestructure` |  administrator skyblock edit save |  OP
 SE_PASTESTRUCT | `skyblockx.se.pastestructure` |  administrator skyblock edit paste |  OP
-SE_REGIONS | `skyblockx.se.regions` |  set positions and make a region |  OP)
+SE_REGIONS | `skyblockx.se.regions` |  set positions and make a region |  OP
+ADMIN_DELETEISLAND | `skyblockx.admin.deleteisland` |  delete island of a player |  OP
+ADMIN_NEWOWNER | `skyblockx.admin.newowner` |  change an island's owner |  OP
+ADMIN_KICKFROMISLAND | `skyblockx.admin.kickfromisland` |  kick a player from their island. |  OP)
