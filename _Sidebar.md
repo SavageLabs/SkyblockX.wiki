@@ -8,4 +8,5 @@
 * [Island Management](https://github.com/illyria-io/SkyblockX/wiki/Island-Management)
 * Utilities
 	* [Permissions Nodes](https://github.com/illyria-io/SkyblockX/wiki/Permissions)
+	* [PlaceholderAPI](https://github.com/illyria-io/SkyblockX/wiki/PlaceholderAPI)
 * [Island Structures/Schematics Guide](https://github.com/illyria-io/SkyblockX/wiki/Structure-Files)
