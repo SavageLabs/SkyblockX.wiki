@@ -4,7 +4,6 @@ CREATE | `skyblockx.create` |  create an island. |  TRUE
 RELOAD | `skyblockx.reload` |  reload the plugin |  OP
 GO | `skyblockx.go` |  go to your island. |  TRUE
 DELETE | `skyblockx.delete` |  delete your island. |  TRUE
-BYPASS | `skyblockx.bypass` |  administrator bypass permisssions. |  OP
 BORDER | `skyblockx.border` |  update your island border. |  TRUE
 COOP | `skyblockx.coop` |  co-op a player. |  TRUE
 MEMBER | `skyblockx.member` |  manage island members. |  TRUE
@@ -24,4 +23,5 @@ SE_REGIONS | `skyblockx.se.regions` |  set positions and make a region |  OP
 ADMIN_DELETEISLAND | `skyblockx.admin.deleteisland` |  delete island of a player |  OP
 ADMIN_NEWOWNER | `skyblockx.admin.newowner` |  change an island's owner |  OP
 ADMIN_KICKFROMISLAND | `skyblockx.admin.kickfromisland` |  kick a player from their island. |  OP
+ADMIN_BYPASS | `skyblockx.admin.bypass` |  bypass any island restrictions |  OP
 ADMIN_CALC | `skyblockx.admin.calc` |  calculate all island's value |  OP)
