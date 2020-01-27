@@ -16,7 +16,6 @@ ALLOWVISITOR | `skyblockx.allowvisitor` |  allow visitors on your island. |  TRU
 QUEST | `skyblockx.quest` |  opening the questing gui. |  TRUE
 OBSIDIANTOLAVA | `skyblockx.obsidiantolava` |  turn obsidian to lava with an empty bucket |  FALSE
 CALC | `skyblockx.calc` |  calculate your island's value |  TRUE
-CHEST | `skyblockx.chest` |  open your island chest |  TRUE
 INFO | `skyblockx.info` |  gets island top information |  TRUE
 SE_SAVESTUCT | `skyblockx.se.savestructure` |  administrator skyblock edit save |  OP
 SE_PASTESTRUCT | `skyblockx.se.pastestructure` |  administrator skyblock edit paste |  OP
