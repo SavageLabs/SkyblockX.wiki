@@ -1,4 +1,4 @@
-* [Installation]https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide)
+* [Installation](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide)
 	* [Minecraft Server Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#setting-up-the-minecraft-server)
 	* [Initial SkyblockX Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#initial-setup)
 		* [World Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#world-setup)
