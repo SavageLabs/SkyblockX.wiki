@@ -22,6 +22,7 @@ SE_SAVESTUCT | `skyblockx.se.savestructure` |  administrator skyblock edit save 
 SE_PASTESTRUCT | `skyblockx.se.pastestructure` |  administrator skyblock edit paste |  OP
 SE_REGIONS | `skyblockx.se.regions` |  set positions and make a region |  OP
 ADMIN_DELETEISLAND | `skyblockx.admin.deleteisland` |  delete island of a player |  OP
+ADMIN_OPENCHEST | `skyblockx.admin.openchest` |  open a island's chest |  OP
 ADMIN_NEWOWNER | `skyblockx.admin.newowner` |  change an island's owner |  OP
 ADMIN_KICKFROMISLAND | `skyblockx.admin.kickfromisland` |  kick a player from their island. |  OP
 ADMIN_BYPASS | `skyblockx.admin.bypass` |  bypass any island restrictions |  OP
