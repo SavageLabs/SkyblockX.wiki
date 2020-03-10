@@ -9,4 +9,5 @@
 * Utilities
 	* [Permissions Nodes](https://github.com/illyria-io/SkyblockX/wiki/Permissions)
 	* [PlaceholderAPI](https://github.com/illyria-io/SkyblockX/wiki/PlaceholderAPI)
-* [Island Structures/Schematics Guide](https://github.com/illyria-io/SkyblockX/wiki/Structure-Files)
+* [Island Struct/Schem Guide](https://github.com/illyria-io/SkyblockX/wiki/Structure-Files)
+* [API](https://github.com/SavageLabs/SkyblockX/wiki/API-Usage)
