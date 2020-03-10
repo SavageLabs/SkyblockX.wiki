@@ -8,6 +8,7 @@ BORDER | `skyblockx.border` |  update your island border. |  TRUE
 COOP | `skyblockx.coop` |  co-op a player. |  TRUE
 MEMBER | `skyblockx.member` |  manage island members. |  TRUE
 REMOVE | `skyblockx.remove` |  remove/expel a player from your island. |  TRUE
+BIOME | `skyblockx.biome` |  set the island biome |  TRUE
 TELEPORT | `skyblockx.teleport` |  teleport to another island. |  TRUE
 LEAVE | `skyblockx.leave` |  leave your island. |  TRUE
 MENU | `skyblockx.menu` |  open the island menu. |  TRUE
