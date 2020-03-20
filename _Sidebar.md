@@ -3,6 +3,7 @@
 	* [Initial SkyblockX Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#initial-setup)
 		* [World Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#world-setup)
 		* [Permissions Setup](https://github.com/illyria-io/SkyblockX/wiki/Setup-Guide#permissions)
+				* [Permissions](https://github.com/SavageLabs/SkyblockX/wiki/Permissions)
 * [Ore Generator](https://github.com/illyria-io/SkyblockX/wiki/Ore-Generator)
 * [Island Border](https://github.com/illyria-io/SkyblockX/wiki/Island-Border) 
 * [Island Management](https://github.com/illyria-io/SkyblockX/wiki/Island-Management)
