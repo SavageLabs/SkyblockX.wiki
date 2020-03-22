@@ -12,7 +12,6 @@ BIOME | `skyblockx.biome` |  set the island biome |  TRUE
 TELEPORT | `skyblockx.teleport` |  teleport to another island. |  TRUE
 LEAVE | `skyblockx.leave` |  leave your island. |  TRUE
 MENU | `skyblockx.menu` |  open the island menu. |  TRUE
-RESET | `skyblockx.reset` |  reset your island. |  TRUE
 HOME | `skyblockx.home` |  manage island homes. |  TRUE
 ALLOWVISITOR | `skyblockx.allowvisitor` |  allow visitors on your island. |  TRUE
 QUEST | `skyblockx.quest` |  opening the questing gui. |  TRUE
