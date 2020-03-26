@@ -3,6 +3,7 @@ Permission Name | Permission Node | Permission Description | Permission Default
 CREATE | `skyblockx.create` |  create an island. |  TRUE
 RELOAD | `skyblockx.reload` |  reload the plugin |  OP
 GO | `skyblockx.go` |  go to your island. |  TRUE
+GO_SET | `skyblockx.go.set` |  set the go point of the island |  TRUE
 DELETE | `skyblockx.delete` |  delete your island. |  TRUE
 BORDER | `skyblockx.border` |  update your island border. |  TRUE
 COOP | `skyblockx.coop` |  co-op a player. |  TRUE
