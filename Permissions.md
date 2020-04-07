@@ -15,6 +15,7 @@ LEAVE | `skyblockx.leave` |  leave your island. |  TRUE
 MENU | `skyblockx.menu` |  open the island menu. |  TRUE
 RESET | `skyblockx.reset` |  reset your island. |  TRUE
 HOME | `skyblockx.home` |  manage island homes. |  TRUE
+WORTH | `skyblockx.worth` |  view your island's value and level |  TRUE
 ALLOWVISITOR | `skyblockx.allowvisitor` |  allow visitors on your island. |  TRUE
 QUEST | `skyblockx.quest` |  opening the questing gui. |  TRUE
 OBSIDIANTOLAVA | `skyblockx.obsidiantolava` |  turn obsidian to lava with an empty bucket |  FALSE
