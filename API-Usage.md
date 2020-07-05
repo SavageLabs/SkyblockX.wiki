@@ -34,8 +34,14 @@ islandQuests.get(0).getGuiDisplayItem();
 IPlayer player = IPlayerKt.getIPlayer(Bukkit.getPlayer("_ProSavage_"));
 Island island = player.getIsland();
 
+// Get Co-Op Islands.
+List<Island> coopIslands = player.getCoopIslands();
+
 // Get the island's team.
 Set<IPlayer> islandMembers = island.getIslandMembers();
+
+// Get an island from location.
+IslandKt.getIslandFromLocation(player.getLocation());
 ```
 
 
