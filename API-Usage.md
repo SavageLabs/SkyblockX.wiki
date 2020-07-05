@@ -1,5 +1,5 @@
 
-SkyblockX is written in Kotlin, the api can be used in Java.
+SkyblockX is written in Kotlin, the api can also be used in Java.
 
 See the [Developers](https://github.com/SavageLabs/SkyblockX#developers) section to get the maven/gradle coordinates for the plugin, or compile it yourself and use it locally.
 
